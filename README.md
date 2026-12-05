@@ -4,7 +4,7 @@
 
 IS 4487 Final Project
 
-**Team:** Edson Marquez, Aaron Iverson, Dakota Meier, Rj Mryzglod, Gerson Perez
+**Team:** Edson Marquez, Aaron Iverson, Dakota Meier, Rj Mryzylod, Gerson Perez
 
 **Video presentation (YouTube):** https://youtu.be/SADtENC7h9E
 
